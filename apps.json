@@ -1,0 +1,26 @@
+{
+  "name": "Le mie app",
+  "apps": [
+    {
+      "name": "GymPlan",
+      "bundleIdentifier": "Fasor.GymPlan",
+      "developerName": "Elia",
+      "localizedDescription": "Schede di allenamento e timer per la palestra.",
+      "iconURL": "https://fasor2k.github.io/fasor-apps/GymPlan.png",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "2",
+          "date": "2026-12-22",
+          "downloadURL": "https://fasor2k.github.io/fasor-apps/GymPlan-1.0-2.ipa",
+          "size": 5113573,
+          "minOSVersion": "27.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ]
+}
